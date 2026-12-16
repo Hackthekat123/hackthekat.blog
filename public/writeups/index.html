@@ -753,6 +753,28 @@ body.htb-page {
       <p class="htb-writeup-summary">IIS RCE via NemesIIS for a foothold, WinSCP credential decryption for RDP access, and a COM DLL hijack chained with GodPotato for SYSTEM.</p>
     </a>
 
+    <a href="Writeup Bedside.html" class="htb-writeup">
+      <div class="htb-writeup-header">
+        <div class="htb-writeup-name">Bedside</div>
+        <div class="htb-writeup-badges">
+          <span class="htb-badge os-linux">Linux</span>
+          <span class="htb-badge diff-medium">Medium</span>
+        </div>
+      </div>
+      <p class="htb-writeup-summary">A research subdomain processes uploads with pdfminer.six, vulnerable to CVE-2025-64512 pickle deserialization, which drops a shell inside a Docker container. An internal esm.sh service on port 3000 is exploited via path traversal to read the developer's SSH key off the host. Root comes from a sudo-runnable MONAI training script that loads attacker-controlled PyTorch checkpoints through torch.load(), planting a pickle payload that sets the SUID bit on bash.</p>
+    </a>
+
+    <a href="Writeup Devhub.html" class="htb-writeup">
+      <div class="htb-writeup-header">
+        <div class="htb-writeup-name">Devhub</div>
+        <div class="htb-writeup-badges">
+          <span class="htb-badge os-linux">Linux</span>
+          <span class="htb-badge diff-medium">Medium</span>
+        </div>
+      </div>
+      <p class="htb-writeup-summary">An MCPJam Inspector 1.4.2 instance on port 6274 is vulnerable to CVE-2026-23744, giving a shell as mcp-dev. A Jupyter Lab token leaked in the process list enables code execution over the kernel websocket as analyst. From there, an internal OPSMCP Flask server exposes a hidden admin tool with a hardcoded API key that dumps the root SSH private key, leading to full root access.</p>
+    </a>
+
 </section>
 
 <footer class="footer">
